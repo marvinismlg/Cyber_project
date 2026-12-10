@@ -2,10 +2,12 @@
 ## The two being compared are AWS and AZURE
 
 # AZURE
+## Annually $1762.56
 ## <img width="1725" height="197" alt="image" src="https://github.com/user-attachments/assets/e670f697-e3e3-4ea0-a055-0c5f060bc4da" />
 [ExportedEstimate.xlsx](https://github.com/user-attachments/files/36130264/ExportedEstimate.xlsx)
 
 
 # AWS
+## Annually $1742.64
 ## <img width="1781" height="167" alt="image" src="https://github.com/user-attachments/assets/bcb05a89-3fbe-438d-b0e5-c291dcaeff92" />
 [6136c308-ff9e-4470-aef0-391a46d60101.pdf](https://github.com/user-attachments/files/36130530/6136c308-ff9e-4470-aef0-391a46d60101.pdf)
