@@ -1,5 +1,15 @@
 # Manufacturing Company Network Project
 
+## Repository Navigation
+
+- [Network diagram](completed_network_Design.png)
+- [Network design summary](network_design_summary.md) and [design choices](network_and_design/design_choices.txt)
+- [Security assessment and controls](security/security.md)
+- [Equipment requirements](Assumptions%20and%20Requirements)
+- [Cloud backup service notes](Cloud%20Service.md)
+- [Three approaches](Three%20approaches.md)
+- [Project requirements](project_requirements.md) (currently describes a fitness center)
+
 ## Project Specification
 
 The manufacturing company operates across an office building and a factory building. Office employees use wired and wireless devices to access engineering designs, financial records, and business applications. Factory devices support production and machinery control, while IP security cameras monitor both buildings. Local servers in the office store sensitive business data and camera footage, while the company’s website and email are hosted in the cloud.
