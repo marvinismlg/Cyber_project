@@ -1,3 +1,6 @@
-<img width="1015" height="566" alt="image" src="https://github.com/user-attachments/assets/8a1a95c5-3993-4fd0-9837-ad6ffe495c90" />
+## A backup server operating on Linux, utilizing 2vCPU's, 8 GiB of ram, 1TB backup storage SSD's, and are located in Virginia
+## The two being compared are AWS and AZURE
 
-<img width="1047" height="532" alt="image" src="https://github.com/user-attachments/assets/dae92be9-44a4-4639-890c-4683fe8ba507" />
+# AZURE
+## <img width="1725" height="197" alt="image" src="https://github.com/user-attachments/assets/e670f697-e3e3-4ea0-a055-0c5f060bc4da" />
+[ExportedEstimate.xlsx](https://github.com/user-attachments/files/36130264/ExportedEstimate.xlsx)
