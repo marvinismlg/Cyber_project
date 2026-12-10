@@ -28,10 +28,6 @@ Backups are stored locally rather than uploaded to a cloud service.
 - Backup hardware can fail, be damaged, or be lost.
 - Local storage is still vulnerable to unauthorized access and malware. Being local does not make a backup immune to breaches.
 
-### Original Slide
-
-![Original slide: advantages and disadvantages of local backup only](https://github.com/user-attachments/assets/c540f330-33ab-4cad-9600-74b8cc54ead3)
-
 ## 2. Cloud Backup with Encryption Before Upload
 
 Data is encrypted before it is sent to the cloud. Authorized users need the appropriate decryption keys to restore readable data.
@@ -48,10 +44,6 @@ Data is encrypted before it is sent to the cloud. Authorized users need the appr
 - Introduces recurring storage and service costs.
 - Encryption is not a complete security guarantee. Weak implementation or compromised keys can expose data, while lost keys can prevent recovery.
 
-### Original Slide
-
-![Original slide: advantages and disadvantages of cloud backup with encryption before upload](https://github.com/user-attachments/assets/9bbbaa9a-ce2e-4012-a948-f3724573cc77)
-
 ## 3. Cloud Backup Without Encryption Before Upload
 
 Data is uploaded without a separate encryption step performed by the company beforehand. This does not necessarily mean that transport encryption or provider-side encryption is absent.
@@ -66,10 +58,6 @@ Data is uploaded without a separate encryption step performed by the company bef
 - Lacks the additional confidentiality protection provided by encryption before upload.
 - Unauthorized access could expose readable data, depending on provider-side protections and access controls.
 - Does not, by itself, demonstrate that the README's encrypted off-site backup requirement has been met.
-
-### Original Slide
-
-![Original slide: advantages and disadvantages of cloud backup without encryption](https://github.com/user-attachments/assets/94bc46f6-df45-4324-adba-3b893b670ab9)
 
 ## Connection to the Manufacturing Project
 
